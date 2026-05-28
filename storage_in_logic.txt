@@ -1,0 +1,104 @@
+----转运费--
+
+----20260526 头程转运费 ，增加 sap账单----
+;
+----取需要更新的单号
+truncate temp.dw_fact_storage_in_logic_bill_no;
+insert into temp.dw_fact_storage_in_logic_bill_no 
+select distinct  bill_offline.refer_hawbcode
+from  temp.temp_un_freight_sg bill_offline 
+where  lower(bill_offline.refer_hawbcode) like 'pi%' and bill_offline.fee_type='头程转运费' and  bill_offline.trdate>=current_date-3 --线下账单异动
+union all 
+select distinct a.nbp_no_storage
+from  business_finance.fact_sap_tail_freight_bill_summary a  ---sap账单异动
+where  a.fee_type='费用-头程-转运费' and  a.etl_date>=current_date -3
+union 
+select distinct a.storage_in_no
+from temp.fact_storage_in_logic a
+left join temp.temp_un_freight_sg  b on a.storage_in_no=b.refer_hawbcode  and b.fee_type='头程转运费'
+where a.Detail_Sorting_Flag=1 and  b.refer_hawbcode  is not null
+union 
+select distinct a.storage_in_no
+from temp.fact_storage_in_logic a
+left join  business_finance.fact_sap_tail_freight_bill_summary  b on a.storage_in_no=b.nbp_no_storage  and b.fee_type='费用-头程-转运费'
+where a.Detail_Sorting_Flag=1 and  b.nbp_no_storage is not null
+;
+----temp.fact_storage_in_logic 数据异动 或账单异动
+
+truncate temp.dw_fact_storage_in_logic_sap_freight_bill;
+insert into temp.dw_fact_storage_in_logic_sap_freight_bill
+select a.nbp_no_storage,sum(a.bill_amount*(case when a.bill_currency_code='CNY' then 1 else  COALESCE(crv.middle_rate,crv1.middle_rate) end )) freight
+from  business_finance.fact_sap_tail_freight_bill_summary a
+left join dw_storage.fact_storage_in_logic   fso on fso.storage_in_no=a.nbp_no_storage and  fso.Detail_Sorting_Flag=1
+left  join dw_public.dim_Currency_Rate_version crv  on cast(crv.date_key as date)=cast(fso.m_Storage_In_Date_Time as date) and  
+                    crv.company_id=7 and crv.Currency_code=a.bill_currency_code and  crv.exchange_currency_id=15
+left  join dw_public.dim_Currency_Rate_version crv1
+            on cast(crv1.date_key as date)=CURRENT_DATE-1  
+            and   crv1.company_id=7 and crv1.currency_code=a.bill_currency_code 
+            and  crv1.exchange_currency_id=15
+    
+where  a.fee_type='费用-头程-转运费' --and  nbp_no_type='销售单号'
+and a.nbp_no_storage in (
+select storage_in_no
+from temp.dw_fact_storage_in_logic_bill_no a
+)
+group by a.nbp_no_storage
+
+;
+---线下导入 
+
+truncate temp.dw_fact_storage_in_logic_offline_freight_bill;
+insert into temp.dw_fact_storage_in_logic_offline_freight_bill
+select  bill_offline.refer_hawbcode refer_hawbcode,
+round(bill_offline.amount*(case when bill_offline.currency_code='CNY' then 1 else  COALESCE(crv.middle_rate,crv1.middle_rate) end ) ,4) as freight
+from  temp.temp_un_freight_sg bill_offline
+left join dw_storage.fact_storage_in_logic   fso on fso.storage_in_no=bill_offline.refer_hawbcode and  fso.Detail_Sorting_Flag=1
+left  join dw_public.dim_Currency_Rate_version crv 
+                    on cast(crv.date_key as date)=cast(fso.m_Storage_In_Date_Time as date) and  
+                    crv.company_id=7 and crv.Currency_code=bill_offline.currency_code and  crv.exchange_currency_id=15
+left  join dw_public.dim_Currency_Rate_version crv1
+            on cast(crv1.date_key as date)=CURRENT_DATE-1  
+            and   crv1.company_id=7 and crv1.currency_code=bill_offline.currency_code 
+            and  crv1.exchange_currency_id=15
+where  lower(bill_offline.refer_hawbcode) like 'pi%' and bill_offline.fee_type='头程转运费'
+and  bill_offline.refer_hawbcode in  (
+select storage_in_no
+from temp.dw_fact_storage_in_logic_bill_no a
+)
+
+;
+truncate temp.dw_fact_storage_in_logic_freight_bill_update;
+insert into temp.dw_fact_storage_in_logic_freight_bill_update
+(storage_in_id ,storage_in_detail_logic_id,freight,	divide_freight)
+select
+storage_in_id,Storage_In_Detail_Logic_Id,freight
+,case when Storage_In_Detail_Logic_Id=min_id then  
+          freight-sum( case when Storage_In_Detail_Logic_Id=min_id then 0 else  divide_freight_c end  )over(partition by storage_in_id)
+else divide_freight_c end  divide_freight
+from (
+        SELECT storage_in_id,Storage_In_Detail_Logic_Id,freight
+        ,trunc(case 
+        when a.freight is not null then
+                        case when    sum(round(a.tj,4)*a.Qty) over(PARTITION by a.storage_in_id)>0  then a.freight*round(a.tj,4)*a.Qty*1.0/sum(round(a.tj,4)*a.Qty) over(PARTITION by a.storage_in_id)
+                            else  cast(a.freight*a.Qty/sum(a.Qty)over(partition by a.storage_in_id ) as numeric(18,4)) end 
+        end,4) as divide_freight_c
+        ,min(Storage_In_Detail_Logic_Id) over(partition by storage_in_id ) min_id
+        from (
+        select fso.storage_in_id
+        ,fso.Storage_In_Detail_Logic_Id
+        ,coalesce(bol.freight,sfb.bill_freight) as freight 
+        ,fso.Apply_Qty qty                                                           
+        ,(gsf.Spec_Length*gsf.Spec_Width*gsf.Spec_Height)::numeric(18,8) tj                                    
+        from dw_storage.fact_storage_in_logic  fso
+        left join temp.dw_fact_storage_in_logic_offline_freight_bill bol on bol.refer_hawbcode=fso.storage_in_no
+				left join temp.dw_fact_storage_in_logic_sap_freight_bill sfb on sfb.storage_in_no=fso.storage_in_no
+        left join dw_public.conf_goods_specifications_summary  gsf on gsf.goods_code=fso.goods_code and  gsf.spec_type=1
+				where  fso.storage_in_no in (
+				select storage_in_no
+				from temp.dw_fact_storage_in_logic_bill_no a)
+        )a 
+)a 
+;
+update dw_storage.fact_storage_in_logic set freight=aa.freight,divide_freight=aa.divide_freight,etl_date=now()
+from  temp.dw_fact_storage_in_logic_freight_bill_update aa 
+where dw_storage.fact_storage_in_logic.storage_in_id=aa.storage_in_id and dw_storage.fact_storage_in_logic.Storage_In_Detail_Logic_Id=aa.Storage_In_Detail_Logic_Id

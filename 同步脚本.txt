@@ -1,0 +1,2755 @@
+{
+    "resourceSettings": {
+        "realtimeResourceSettings": {
+            "resourceGroupIdentifier": "S_res_group_404123561702144_1591690102965"
+        },
+        "offlineResourceSettings": {
+            "resourceGroupIdentifier": "S_res_group_404123561702144_1591690102965"
+        }
+    },
+    "tableMappings": [
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "saletargetspc_24",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_saletargetspc_24"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_oAhLrzMODMd8ZZSP"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "saletargetspc_25",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_saletargetspc_25"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_R64yWDWiEnDEzMaj"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "saletargetspclabel_24",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_saletargetspclabel_24"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_pxMbXYyafvIotxvt"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "saletargetspclabel_25",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_saletargetspclabel_25"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_zlfB7PLodYNoTgky"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "saletargetspcnumbervalueexpand_24",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_saletargetspcnumbervalueexpand_24"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_O64t4nzDsUHLIOyw"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "saletargetspcnumbervalueexpand_25",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_saletargetspcnumbervalueexpand_25"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_psYUMv0EXpsFXfeW"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "saletargetspctoskunumbervalueexpand_24",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_saletargetspctoskunumbervalueexpand_24"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_akqbhuaESFeBY7Y0"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "saletargetspctoskunumbervalueexpand_25",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_saletargetspctoskunumbervalueexpand_25"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_Jqr0Atr0kNHaYw3h"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsalelog_24",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsalelog_24"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_MJfwD86iYhIOopji"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsalelog_25",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsalelog_25"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_kFmr00tU4LqWCN2q"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsalelog_26",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsalelog_26"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_81bqmzb6gllIHaLI"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsalelogdetail_24",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsalelogdetail_24"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_ZXOeZVXI0OkpNZFK"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsalelogdetail_25",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsalelogdetail_25"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_fvniIZlJB6bXjpdL"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsalelogdetail_26",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsalelogdetail_26"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_XnXsbYZdM873ojgq"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanapproval_23",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanapproval_23"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_geMIUkWkad4VZqim"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanapproval_24",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanapproval_24"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_A0BSxmR8tdGGykqQ"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanapproval_25",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanapproval_25"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_7B5maNRwlu1Vo7SB"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanapprovaldetail_23",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanapprovaldetail_23"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_Op7E3q6cMh8cYdBk"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanapprovaldetail_24",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanapprovaldetail_24"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "DefineDstTableSettings",
+                    "ruleName": "DefineDstTableSettings_Table_b7o8AhKeIBovybt2"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanapprovaldetail_25",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanapprovaldetail_25"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversionstocktypestockratio_23",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanversionstocktypestockratio_23"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversionstocktypestockratio_24",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanversionstocktypestockratio_24"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversionstocktypestockratio_25",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanversionstocktypestockratio_25"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversionstocktypestockratio_26",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanversionstocktypestockratio_26"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversionstocktypestockratio_27",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "SplitPk",
+                    "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanversionstocktypestockratio_27"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                },
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "saletargetspcnumbervalueexpand_26",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "saletargetspc_26",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "saletargetspctoskunumbervalueexpand_26",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "saletargetspclabel_26",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsalelog_27",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsalelogdetail_27",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "skustoragelog_26",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "skustoragelog_27",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "skustoragelog_28",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "skustoragelogdetail_26",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "skustoragelogdetail_27",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "skustoragelogdetail_28",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleskuplan_24",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleskuplan_25",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleskuplan_26",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleskuplan_27",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleskuplan_28",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversionstocktypeqty_23",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversionstocktypeqty_24",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversionstocktypeqty_25",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversionstocktypeqty_26",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversionstocktypeqty_27",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversionstocktypeqty_28",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversion_23",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversion_24",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversion_25",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversion_26",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversion_27",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplanversion_28",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplan_23",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplan_24",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplan_25",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplan_26",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplan_27",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        },
+        {
+            "sourceObjectSelectionRules": [
+                {
+                    "expression": "erp_nbp2_finance_rds",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Datasource"
+                },
+                {
+                    "expression": "erp_nbp2_materialcontrol",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Database"
+                },
+                {
+                    "expression": "spcsaleplan_28",
+                    "action": "Include",
+                    "expressionType": "Exact",
+                    "objectType": "Table"
+                }
+            ],
+            "transformationRules": [
+                {
+                    "ruleTargetType": "Table",
+                    "ruleActionType": "Rename",
+                    "ruleName": "table_rule"
+                },
+                {
+                    "ruleTargetType": "Schema",
+                    "ruleActionType": "Rename",
+                    "ruleName": "schema_rule"
+                }
+            ]
+        }
+    ],
+    "sourceDataSourceSettings": [
+        {
+            "dataSourceProperties": {
+                "timeZone": "Asia/Shanghai",
+                "encoding": "UTF-8"
+            },
+            "dataSourceName": "erp_nbp2_finance_rds"
+        }
+    ],
+    "jobSettings": {
+        "runtimeSettings": [],
+        "ddlHandlingSettings": [],
+        "columnDataTypeSettings": [],
+        "cycleScheduleSettings": {},
+        "channelSettings": {}
+    },
+    "destinationDataSourceType": "Hologres",
+    "transformationRules": [
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_saletargetspc_24",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SaleTargetSpcId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_saletargetspc_25",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SaleTargetSpcId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_saletargetspclabel_24",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SaleTargetSpcLabelId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_saletargetspclabel_25",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SaleTargetSpcLabelId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_saletargetspcnumbervalueexpand_24",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SaleTargetSpcNumberValueExpandId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_saletargetspcnumbervalueexpand_25",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SaleTargetSpcNumberValueExpandId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_saletargetspctoskunumbervalueexpand_24",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SaleTargetSpcToSkuNumberValueExpandId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_saletargetspctoskunumbervalueexpand_25",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SaleTargetSpcToSkuNumberValueExpandId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsalelog_24",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSaleLogId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsalelog_25",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSaleLogId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsalelog_26",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSaleLogId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsalelogdetail_24",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSaleLogDetailId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsalelogdetail_25",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSaleLogDetailId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsalelogdetail_26",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSaleLogDetailId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanapproval_23",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSalePlanApprovalId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanapproval_24",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSalePlanApprovalId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanapproval_25",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSalePlanApprovalId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanapprovaldetail_23",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSalePlanApprovalDetailId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanapprovaldetail_24",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSalePlanApprovalDetailId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanapprovaldetail_25",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSalePlanApprovalDetailId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanversionstocktypestockratio_23",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSalePlanVersionStockTypeStockRatioId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanversionstocktypestockratio_24",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSalePlanVersionStockTypeStockRatioId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanversionstocktypestockratio_25",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSalePlanVersionStockTypeStockRatioId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanversionstocktypestockratio_26",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSalePlanVersionStockTypeStockRatioId"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "_auto_rule_SplitPk_Table_erp_nbp2_materialcontrol_spcsaleplanversionstocktypestockratio_27",
+            "ruleActionType": "SplitPk",
+            "ruleExpression": {
+                "disableSplitPk": false,
+                "splitPk": "SPCSalePlanVersionStockTypeStockRatioId"
+            }
+        },
+        {
+            "ruleTargetType": "Schema",
+            "ruleName": "di_to_default_schema_rule",
+            "ruleActionType": "Rename",
+            "ruleExpression": {
+                "variables": [],
+                "expression": "${srcDatabaseName}"
+            }
+        },
+        {
+            "ruleTargetType": "Schema",
+            "ruleName": "di_to_public_schema_rule",
+            "ruleActionType": "Rename",
+            "ruleExpression": {
+                "variables": [],
+                "expression": "public"
+            }
+        },
+        {
+            "ruleTargetType": "Schema",
+            "ruleName": "schema_rule",
+            "ruleActionType": "Rename",
+            "ruleExpression": {
+                "variables": [
+                    {
+                        "variableName": "srcDatabaseName",
+                        "variableRules": [
+                            {
+                                "from": "-",
+                                "to": "_"
+                            }
+                        ]
+                    }
+                ],
+                "expression": "ods_${srcDatabaseName}"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "table_rule",
+            "ruleActionType": "Rename",
+            "ruleExpression": {
+                "variables": [
+                    {
+                        "variableName": "srcDatasourceName",
+                        "variableRules": []
+                    },
+                    {
+                        "variableName": "srcDatabaseName",
+                        "variableRules": []
+                    },
+                    {
+                        "variableName": "srcTableName",
+                        "variableRules": []
+                    }
+                ],
+                "expression": "${srcTableName}"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_81bqmzb6gllIHaLI",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.spcsalelog_26 (\n   spcsalelogid      BIGINT NOT NULL,\n   spcsaleid         BIGINT NOT NULL,\n   splittablename    TEXT NOT NULL,\n   operationtype     TEXT NOT NULL,\n   operationman      TEXT NOT NULL,\n   operationmanname  TEXT NOT NULL,\n   operationdatetime TIMESTAMP WITH TIME ZONE NOT NULL,\n   createmanname     TEXT NOT NULL,\n   trmanname         TEXT NOT NULL,\n   createman         TEXT NOT NULL,\n   createdatetime    TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman             TEXT NOT NULL,\n   trdatetime        TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion         TIMESTAMP WITH TIME ZONE NOT NULL,\n   PRIMARY KEY(spcsalelogid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelog_26', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelog_26', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelog_26', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.spcsalelog_26 IS 'SPC销售商品日志表_26';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_26.spcsalelogid IS 'SPC销售商品日志表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_26.spcsaleid IS 'SPC销售商品表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_26.splittablename IS '分表名(26)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_26.operationtype IS '操作类型|工具初始化';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_26.operationman IS '操作人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_26.operationmanname IS '操作人名';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_26.operationdatetime IS '操作时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_26.createmanname IS '创建人名称';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_26.trmanname IS '异动人名称';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_26.createman IS '创建人账号';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_26.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_26.trman IS '异动人账号';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_26.trdatetime IS '异动时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_26.trversion IS '时间戳';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_kFmr00tU4LqWCN2q",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.spcsalelog_25 (\n   spcsalelogid      BIGINT NOT NULL,\n   spcsaleid         BIGINT NOT NULL,\n   splittablename    TEXT NOT NULL,\n   operationtype     TEXT NOT NULL,\n   operationman      TEXT NOT NULL,\n   operationmanname  TEXT NOT NULL,\n   operationdatetime TIMESTAMP WITH TIME ZONE NOT NULL,\n   createmanname     TEXT NOT NULL,\n   trmanname         TEXT NOT NULL,\n   createman         TEXT NOT NULL,\n   createdatetime    TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman             TEXT NOT NULL,\n   trdatetime        TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion         TIMESTAMP WITH TIME ZONE NOT NULL,\n   PRIMARY KEY(spcsalelogid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelog_25', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelog_25', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelog_25', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.spcsalelog_25 IS 'SPC销售商品日志表_25';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_25.spcsalelogid IS 'SPC销售商品日志表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_25.spcsaleid IS 'SPC销售商品表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_25.splittablename IS '分表名(25)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_25.operationtype IS '操作类型|工具初始化';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_25.operationman IS '操作人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_25.operationmanname IS '操作人名';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_25.operationdatetime IS '操作时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_25.createmanname IS '创建人名称';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_25.trmanname IS '异动人名称';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_25.createman IS '创建人账号';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_25.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_25.trman IS '异动人账号';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_25.trdatetime IS '异动时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_25.trversion IS '时间戳';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_Jqr0Atr0kNHaYw3h",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25 (\n   saletargetspctoskunumbervalueexpandid BIGINT NOT NULL,\n   splittablename                        TEXT NOT NULL,\n   saletargetproductid                   BIGINT NOT NULL,\n   saletargetproducttoskuid              BIGINT NOT NULL,\n   saletargetspcid                       BIGINT NOT NULL,\n   expandname                            TEXT NOT NULL,\n   expandnamedisplay                     TEXT NOT NULL,\n   expandnumbervalue                     DECIMAL(38,18),\n   createman                             TEXT NOT NULL,\n   createdatetime                        TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman                                 TEXT NOT NULL,\n   trdatetime                            TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion                             TIMESTAMP WITH TIME ZONE NOT NULL,\n   PRIMARY KEY(saletargetspctoskunumbervalueexpandid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25 IS '销售目标商品制定对应Sku数值扩展表_24';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25.saletargetspctoskunumbervalueexpandid IS '销售目标商品制定对应Sku数值扩展表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25.splittablename IS '分表名(YY)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25.saletargetproductid IS '销售目标商品表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25.saletargetproducttoskuid IS '销售目标商品对应Sku表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25.saletargetspcid IS '销售目标Spc表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25.expandname IS '拓展名称名称,注:apollo[SaleTargetSpcToSkuNumberValueExpand]';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25.expandnamedisplay IS '拓展名称名称显示值';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25.expandnumbervalue IS '拓展数值';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25.createman IS '创建人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25.trman IS '更新人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25.trdatetime IS '更新时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_25.trversion IS '时间戳';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_psYUMv0EXpsFXfeW",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25 (\n   saletargetspcnumbervalueexpandid BIGINT NOT NULL,\n   splittablename                   TEXT NOT NULL,\n   saletargetproductid              BIGINT NOT NULL,\n   saletargetspcid                  BIGINT NOT NULL,\n   expandname                       TEXT NOT NULL,\n   expandnamedisplay                TEXT NOT NULL,\n   expandnumbervalue                DECIMAL(38,18),\n   createman                        TEXT NOT NULL,\n   createdatetime                   TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman                            TEXT NOT NULL,\n   trdatetime                       TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion                        TIMESTAMP WITH TIME ZONE NOT NULL,\n   PRIMARY KEY(saletargetspcnumbervalueexpandid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25 IS '销售目标商品制定数值扩展表_24';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25.saletargetspcnumbervalueexpandid IS '销售目标商品制定数值扩展表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25.splittablename IS '分表名(YY)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25.saletargetproductid IS '销售目标商品表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25.saletargetspcid IS '销售目标Spc表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25.expandname IS '拓展名称名称,注:apollo[SaleTargetSpcNumberValueExpand]';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25.expandnamedisplay IS '拓展名称名称显示值';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25.expandnumbervalue IS '拓展数值';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25.createman IS '创建人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25.trman IS '更新人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25.trdatetime IS '更新时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_25.trversion IS '时间戳';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_akqbhuaESFeBY7Y0",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24 (\n   saletargetspctoskunumbervalueexpandid BIGINT NOT NULL,\n   splittablename                        TEXT NOT NULL,\n   saletargetproductid                   BIGINT NOT NULL,\n   saletargetproducttoskuid              BIGINT NOT NULL,\n   saletargetspcid                       BIGINT NOT NULL,\n   expandname                            TEXT NOT NULL,\n   expandnamedisplay                     TEXT NOT NULL,\n   expandnumbervalue                     DECIMAL(38,18),\n   createman                             TEXT NOT NULL,\n   createdatetime                        TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman                                 TEXT NOT NULL,\n   trdatetime                            TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion                             TIMESTAMP WITH TIME ZONE NOT NULL,\n   PRIMARY KEY(saletargetspctoskunumbervalueexpandid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24 IS '销售目标商品制定对应Sku数值扩展表_24';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24.saletargetspctoskunumbervalueexpandid IS '销售目标商品制定对应Sku数值扩展表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24.splittablename IS '分表名(YY)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24.saletargetproductid IS '销售目标商品表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24.saletargetproducttoskuid IS '销售目标商品对应Sku表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24.saletargetspcid IS '销售目标Spc表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24.expandname IS '拓展名称名称,注:apollo[SaleTargetSpcToSkuNumberValueExpand]';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24.expandnamedisplay IS '拓展名称名称显示值';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24.expandnumbervalue IS '拓展数值';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24.createman IS '创建人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24.trman IS '更新人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24.trdatetime IS '更新时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspctoskunumbervalueexpand_24.trversion IS '时间戳';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_O64t4nzDsUHLIOyw",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24 (\n   saletargetspcnumbervalueexpandid BIGINT NOT NULL,\n   splittablename                   TEXT NOT NULL,\n   saletargetproductid              BIGINT NOT NULL,\n   saletargetspcid                  BIGINT NOT NULL,\n   expandname                       TEXT NOT NULL,\n   expandnamedisplay                TEXT NOT NULL,\n   expandnumbervalue                DECIMAL(38,18),\n   createman                        TEXT NOT NULL,\n   createdatetime                   TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman                            TEXT NOT NULL,\n   trdatetime                       TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion                        TIMESTAMP WITH TIME ZONE NOT NULL,\n   PRIMARY KEY(saletargetspcnumbervalueexpandid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24 IS '销售目标商品制定数值扩展表_24';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24.saletargetspcnumbervalueexpandid IS '销售目标商品制定数值扩展表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24.splittablename IS '分表名(YY)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24.saletargetproductid IS '销售目标商品表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24.saletargetspcid IS '销售目标Spc表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24.expandname IS '拓展名称名称,注:apollo[SaleTargetSpcNumberValueExpand]';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24.expandnamedisplay IS '拓展名称名称显示值';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24.expandnumbervalue IS '拓展数值';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24.createman IS '创建人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24.trman IS '更新人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24.trdatetime IS '更新时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspcnumbervalueexpand_24.trversion IS '时间戳';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_pxMbXYyafvIotxvt",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.saletargetspclabel_24 (\n   saletargetspclabelid BIGINT NOT NULL,\n   splittablename       TEXT NOT NULL,\n   saletargetproductid  BIGINT NOT NULL,\n   saletargetspcid      BIGINT NOT NULL,\n   labelname            TEXT NOT NULL,\n   labelnamedisplay     TEXT NOT NULL,\n   labelvalue           TEXT NOT NULL,\n   createman            TEXT NOT NULL,\n   createdatetime       TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman                TEXT NOT NULL,\n   trdatetime           TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion            TIMESTAMP WITH TIME ZONE NOT NULL,\n   PRIMARY KEY(saletargetspclabelid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspclabel_24', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspclabel_24', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspclabel_24', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.saletargetspclabel_24 IS '销售目标商品制定标签表_24';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_24.saletargetspclabelid IS '销售目标商品制定标签表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_24.splittablename IS '分表名(YY)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_24.saletargetproductid IS '销售目标商品表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_24.saletargetspcid IS '销售目标Spc表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_24.labelname IS '标签名称,注:apollo[SaleTargetSpcLabel]';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_24.labelnamedisplay IS '标签名称显示值';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_24.labelvalue IS '标签值';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_24.createman IS '创建人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_24.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_24.trman IS '更新人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_24.trdatetime IS '更新时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_24.trversion IS '时间戳';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_R64yWDWiEnDEzMaj",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.saletargetspc_25 (\n   saletargetspcid                  BIGINT NOT NULL,\n   splittablename                   TEXT NOT NULL,\n   saletargetproductid              BIGINT NOT NULL,\n   targetmonth                      TEXT NOT NULL,\n   formulateman                     TEXT NOT NULL,\n   formulatemanname                 TEXT NOT NULL,\n   saletargeprice                   DECIMAL(38,18),\n   saletargeqty                     BIGINT,\n   saletargeset                     DECIMAL(38,18),\n   saletargecomplete                DECIMAL(38,18),\n   saletargeactualgrossprofitmargin DECIMAL(38,18),\n   createman                        TEXT NOT NULL,\n   createdatetime                   TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman                            TEXT NOT NULL,\n   trdatetime                       TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion                        TIMESTAMP WITH TIME ZONE NOT NULL,\n   stockstatus                      BIGINT NOT NULL,\n   spcdescribe                      TEXT,\n   formulatemanplatformdeptid       BIGINT NOT NULL,\n   PRIMARY KEY(saletargetspcid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspc_25', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspc_25', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspc_25', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.saletargetspc_25 IS '销售目标商品制定表_24';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.saletargetspcid IS '销售目标商品制定表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.splittablename IS '分表名(YY)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.saletargetproductid IS '销售目标商品表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.targetmonth IS '目标月(YYMM)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.formulateman IS '制定人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.formulatemanname IS '制定人名';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.saletargeprice IS '销售目标售价';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.saletargeqty IS '销售目标量';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.saletargeset IS '销售目标-制定';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.saletargecomplete IS '销售目标-完成';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.saletargeactualgrossprofitmargin IS '销售目标实际毛利率';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.createman IS '创建人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.trman IS '更新人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.trdatetime IS '更新时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.trversion IS '时间戳';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.stockstatus IS '库存情况|0:正常;1:缺货;2:充足;3:积压';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.spcdescribe IS 'Spc说明';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_25.formulatemanplatformdeptid IS '制定人平台部门表ID';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_oAhLrzMODMd8ZZSP",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.saletargetspc_24 (\n   saletargetspcid                  BIGINT NOT NULL,\n   splittablename                   TEXT NOT NULL,\n   saletargetproductid              BIGINT NOT NULL,\n   targetmonth                      TEXT NOT NULL,\n   formulateman                     TEXT NOT NULL,\n   formulatemanname                 TEXT NOT NULL,\n   saletargeprice                   DECIMAL(38,18),\n   saletargeqty                     BIGINT,\n   saletargeset                     DECIMAL(38,18),\n   saletargecomplete                DECIMAL(38,18),\n   saletargeactualgrossprofitmargin DECIMAL(38,18),\n   createman                        TEXT NOT NULL,\n   createdatetime                   TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman                            TEXT NOT NULL,\n   trdatetime                       TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion                        TIMESTAMP WITH TIME ZONE NOT NULL,\n   stockstatus                      BIGINT NOT NULL,\n   spcdescribe                      TEXT,\n   formulatemanplatformdeptid       BIGINT NOT NULL,\n   PRIMARY KEY(saletargetspcid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspc_24', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspc_24', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspc_24', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.saletargetspc_24 IS '销售目标商品制定表_24';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.saletargetspcid IS '销售目标商品制定表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.splittablename IS '分表名(YY)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.saletargetproductid IS '销售目标商品表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.targetmonth IS '目标月(YYMM)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.formulateman IS '制定人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.formulatemanname IS '制定人名';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.saletargeprice IS '销售目标售价';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.saletargeqty IS '销售目标量';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.saletargeset IS '销售目标-制定';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.saletargecomplete IS '销售目标-完成';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.saletargeactualgrossprofitmargin IS '销售目标实际毛利率';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.createman IS '创建人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.trman IS '更新人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.trdatetime IS '更新时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.trversion IS '时间戳';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.stockstatus IS '库存情况|0:正常;1:缺货;2:充足;3:积压';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.spcdescribe IS 'Spc说明';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspc_24.formulatemanplatformdeptid IS '制定人平台部门表ID';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_zlfB7PLodYNoTgky",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.saletargetspclabel_25 (\n   saletargetspclabelid BIGINT NOT NULL,\n   splittablename       TEXT NOT NULL,\n   saletargetproductid  BIGINT NOT NULL,\n   saletargetspcid      BIGINT NOT NULL,\n   labelname            TEXT NOT NULL,\n   labelnamedisplay     TEXT NOT NULL,\n   labelvalue           TEXT NOT NULL,\n   createman            TEXT NOT NULL,\n   createdatetime       TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman                TEXT NOT NULL,\n   trdatetime           TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion            TIMESTAMP WITH TIME ZONE NOT NULL,\n   PRIMARY KEY(saletargetspclabelid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspclabel_25', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspclabel_25', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.saletargetspclabel_25', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.saletargetspclabel_25 IS '销售目标商品制定标签表_24';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_25.saletargetspclabelid IS '销售目标商品制定标签表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_25.splittablename IS '分表名(YY)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_25.saletargetproductid IS '销售目标商品表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_25.saletargetspcid IS '销售目标Spc表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_25.labelname IS '标签名称,注:apollo[SaleTargetSpcLabel]';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_25.labelnamedisplay IS '标签名称显示值';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_25.labelvalue IS '标签值';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_25.createman IS '创建人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_25.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_25.trman IS '更新人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_25.trdatetime IS '更新时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.saletargetspclabel_25.trversion IS '时间戳';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_MJfwD86iYhIOopji",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.spcsalelog_24 (\n   spcsalelogid      BIGINT NOT NULL,\n   spcsaleid         BIGINT NOT NULL,\n   splittablename    TEXT NOT NULL,\n   operationtype     TEXT NOT NULL,\n   operationman      TEXT NOT NULL,\n   operationmanname  TEXT NOT NULL,\n   operationdatetime TIMESTAMP WITH TIME ZONE NOT NULL,\n   createmanname     TEXT NOT NULL,\n   trmanname         TEXT NOT NULL,\n   createman         TEXT NOT NULL,\n   createdatetime    TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman             TEXT NOT NULL,\n   trdatetime        TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion         TIMESTAMP WITH TIME ZONE NOT NULL,\n   PRIMARY KEY(spcsalelogid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelog_24', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelog_24', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelog_24', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.spcsalelog_24 IS 'SPC销售商品日志表_24';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_24.spcsalelogid IS 'SPC销售商品日志表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_24.spcsaleid IS 'SPC销售商品表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_24.splittablename IS '分表名(24)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_24.operationtype IS '操作类型|工具初始化';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_24.operationman IS '操作人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_24.operationmanname IS '操作人名';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_24.operationdatetime IS '操作时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_24.createmanname IS '创建人名称';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_24.trmanname IS '异动人名称';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_24.createman IS '创建人账号';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_24.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_24.trman IS '异动人账号';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_24.trdatetime IS '异动时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelog_24.trversion IS '时间戳';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_ZXOeZVXI0OkpNZFK",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.spcsalelogdetail_24 (\n   spcsalelogdetailid BIGINT NOT NULL,\n   spcsalelogid       BIGINT NOT NULL,\n   splittablename     TEXT NOT NULL,\n   planmonth          TEXT NOT NULL,\n   operationcolumn    TEXT NOT NULL,\n   operationtype      TEXT NOT NULL,\n   operationcontent   TEXT NOT NULL,\n   logtype            BIGINT NOT NULL,\n   createman          TEXT NOT NULL,\n   createdatetime     TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman              TEXT NOT NULL,\n   trdatetime         TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion          TIMESTAMP WITH TIME ZONE NOT NULL,\n   PRIMARY KEY(spcsalelogdetailid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelogdetail_24', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelogdetail_24', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelogdetail_24', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.spcsalelogdetail_24 IS 'SPC销售商品日志明细表_24';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_24.spcsalelogdetailid IS 'SPC销售商品日志明细表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_24.spcsalelogid IS 'SPC销售商品日志表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_24.splittablename IS '分表名(24)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_24.planmonth IS '计划月(YYMM)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_24.operationcolumn IS '操作字段';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_24.operationtype IS '操作类型';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_24.operationcontent IS '操作内容';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_24.logtype IS '日志类型|0:系统日志|;1:业务日志';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_24.createman IS '创建人账号';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_24.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_24.trman IS '异动人账号';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_24.trdatetime IS '异动时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_24.trversion IS '时间戳';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_fvniIZlJB6bXjpdL",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.spcsalelogdetail_25 (\n   spcsalelogdetailid BIGINT NOT NULL,\n   spcsalelogid       BIGINT NOT NULL,\n   splittablename     TEXT NOT NULL,\n   planmonth          TEXT NOT NULL,\n   operationcolumn    TEXT NOT NULL,\n   operationtype      TEXT NOT NULL,\n   operationcontent   TEXT NOT NULL,\n   logtype            BIGINT NOT NULL,\n   createman          TEXT NOT NULL,\n   createdatetime     TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman              TEXT NOT NULL,\n   trdatetime         TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion          TIMESTAMP WITH TIME ZONE NOT NULL,\n   PRIMARY KEY(spcsalelogdetailid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelogdetail_25', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelogdetail_25', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelogdetail_25', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.spcsalelogdetail_25 IS 'SPC销售商品日志明细表_25';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_25.spcsalelogdetailid IS 'SPC销售商品日志明细表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_25.spcsalelogid IS 'SPC销售商品日志表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_25.splittablename IS '分表名(25)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_25.planmonth IS '计划月(YYMM)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_25.operationcolumn IS '操作字段';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_25.operationtype IS '操作类型';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_25.operationcontent IS '操作内容';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_25.logtype IS '日志类型|0:系统日志|;1:业务日志';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_25.createman IS '创建人账号';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_25.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_25.trman IS '异动人账号';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_25.trdatetime IS '异动时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_25.trversion IS '时间戳';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_XnXsbYZdM873ojgq",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.spcsalelogdetail_26 (\n   spcsalelogdetailid BIGINT NOT NULL,\n   spcsalelogid       BIGINT NOT NULL,\n   splittablename     TEXT NOT NULL,\n   planmonth          TEXT NOT NULL,\n   operationcolumn    TEXT NOT NULL,\n   operationtype      TEXT NOT NULL,\n   operationcontent   TEXT NOT NULL,\n   logtype            BIGINT NOT NULL,\n   createman          TEXT NOT NULL,\n   createdatetime     TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman              TEXT NOT NULL,\n   trdatetime         TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion          TIMESTAMP WITH TIME ZONE NOT NULL,\n   PRIMARY KEY(spcsalelogdetailid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelogdetail_26', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelogdetail_26', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsalelogdetail_26', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.spcsalelogdetail_26 IS 'SPC销售商品日志明细表_26';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_26.spcsalelogdetailid IS 'SPC销售商品日志明细表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_26.spcsalelogid IS 'SPC销售商品日志表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_26.splittablename IS '分表名(26)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_26.planmonth IS '计划月(YYMM)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_26.operationcolumn IS '操作字段';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_26.operationtype IS '操作类型';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_26.operationcontent IS '操作内容';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_26.logtype IS '日志类型|0:系统日志|;1:业务日志';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_26.createman IS '创建人账号';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_26.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_26.trman IS '异动人账号';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_26.trdatetime IS '异动时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsalelogdetail_26.trversion IS '时间戳';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_geMIUkWkad4VZqim",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23 (\n   spcsaleplanapprovalid       BIGINT NOT NULL,\n   splittablename              TEXT NOT NULL,\n   spcsaleid                   BIGINT NOT NULL,\n   submitmonth                 TEXT NOT NULL,\n   planexplain                 TEXT NOT NULL,\n   approvalordersubmitman      TEXT NOT NULL,\n   approvalordersubmitmanname  TEXT NOT NULL,\n   approvalordersubmitdatetime TIMESTAMP WITH TIME ZONE NOT NULL,\n   reviewprocesscode           TEXT NOT NULL,\n   currentauditversionno       TEXT NOT NULL,\n   currentauditstagename       TEXT NOT NULL,\n   approvalstate               BIGINT NOT NULL,\n   approvalresult              TEXT NOT NULL,\n   approvalrejectwarn          BIGINT NOT NULL,\n   createman                   TEXT NOT NULL,\n   createdatetime              TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman                       TEXT NOT NULL,\n   trdatetime                  TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion                   TIMESTAMP WITH TIME ZONE NOT NULL,\n   approvalordertype           BIGINT NOT NULL,\n   PRIMARY KEY(spcsaleplanapprovalid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23 IS 'SPC销售计划确认表_23';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.spcsaleplanapprovalid IS 'SPC销售计划确认表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.splittablename IS '分表名(23)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.spcsaleid IS 'SPC销售商品表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.submitmonth IS '提交月(23MM)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.planexplain IS '计划说明';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.approvalordersubmitman IS '确认单提交人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.approvalordersubmitmanname IS '确认单提交人名';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.approvalordersubmitdatetime IS '确认单提交时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.reviewprocesscode IS '审核流程编码';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.currentauditversionno IS '当前审核阶段版本号';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.currentauditstagename IS '当前审核阶段名称';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.approvalstate IS '确认状态|0:暂存;1:待确认;2:确认通过;3:确认驳回;4:无需确认';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.approvalresult IS '确认结果';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.approvalrejectwarn IS '确认驳回提醒|0:不提醒;1:提醒';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.createman IS '创建人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.trman IS '更新人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.trdatetime IS '更新时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.trversion IS '时间戳';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_23.approvalordertype IS '确认单类型|0:修改变更单;1:隐藏变更单';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_A0BSxmR8tdGGykqQ",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24 (\n   spcsaleplanapprovalid       BIGINT NOT NULL,\n   splittablename              TEXT NOT NULL,\n   spcsaleid                   BIGINT NOT NULL,\n   submitmonth                 TEXT NOT NULL,\n   planexplain                 TEXT NOT NULL,\n   approvalordersubmitman      TEXT NOT NULL,\n   approvalordersubmitmanname  TEXT NOT NULL,\n   approvalordersubmitdatetime TIMESTAMP WITH TIME ZONE NOT NULL,\n   reviewprocesscode           TEXT NOT NULL,\n   currentauditversionno       TEXT NOT NULL,\n   currentauditstagename       TEXT NOT NULL,\n   approvalstate               BIGINT NOT NULL,\n   approvalresult              TEXT NOT NULL,\n   approvalrejectwarn          BIGINT NOT NULL,\n   createman                   TEXT NOT NULL,\n   createdatetime              TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman                       TEXT NOT NULL,\n   trdatetime                  TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion                   TIMESTAMP WITH TIME ZONE NOT NULL,\n   approvalordertype           BIGINT NOT NULL,\n   PRIMARY KEY(spcsaleplanapprovalid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24 IS 'SPC销售计划确认表_24';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.spcsaleplanapprovalid IS 'SPC销售计划确认表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.splittablename IS '分表名(24)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.spcsaleid IS 'SPC销售商品表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.submitmonth IS '提交月(24MM)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.planexplain IS '计划说明';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.approvalordersubmitman IS '确认单提交人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.approvalordersubmitmanname IS '确认单提交人名';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.approvalordersubmitdatetime IS '确认单提交时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.reviewprocesscode IS '审核流程编码';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.currentauditversionno IS '当前审核阶段版本号';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.currentauditstagename IS '当前审核阶段名称';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.approvalstate IS '确认状态|0:暂存;1:待确认;2:确认通过;3:确认驳回;4:无需确认';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.approvalresult IS '确认结果';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.approvalrejectwarn IS '确认驳回提醒|0:不提醒;1:提醒';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.createman IS '创建人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.trman IS '更新人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.trdatetime IS '更新时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.trversion IS '时间戳';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_24.approvalordertype IS '确认单类型|0:修改变更单;1:隐藏变更单';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_7B5maNRwlu1Vo7SB",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25 (\n   spcsaleplanapprovalid       BIGINT NOT NULL,\n   splittablename              TEXT NOT NULL,\n   spcsaleid                   BIGINT NOT NULL,\n   submitmonth                 TEXT NOT NULL,\n   planexplain                 TEXT NOT NULL,\n   approvalordersubmitman      TEXT NOT NULL,\n   approvalordersubmitmanname  TEXT NOT NULL,\n   approvalordersubmitdatetime TIMESTAMP WITH TIME ZONE NOT NULL,\n   reviewprocesscode           TEXT NOT NULL,\n   currentauditversionno       TEXT NOT NULL,\n   currentauditstagename       TEXT NOT NULL,\n   approvalstate               BIGINT NOT NULL,\n   approvalresult              TEXT NOT NULL,\n   approvalrejectwarn          BIGINT NOT NULL,\n   createman                   TEXT NOT NULL,\n   createdatetime              TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman                       TEXT NOT NULL,\n   trdatetime                  TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion                   TIMESTAMP WITH TIME ZONE NOT NULL,\n   approvalordertype           BIGINT NOT NULL,\n   PRIMARY KEY(spcsaleplanapprovalid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25 IS 'SPC销售计划确认表_25';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.spcsaleplanapprovalid IS 'SPC销售计划确认表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.splittablename IS '分表名(25)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.spcsaleid IS 'SPC销售商品表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.submitmonth IS '提交月(25MM)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.planexplain IS '计划说明';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.approvalordersubmitman IS '确认单提交人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.approvalordersubmitmanname IS '确认单提交人名';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.approvalordersubmitdatetime IS '确认单提交时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.reviewprocesscode IS '审核流程编码';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.currentauditversionno IS '当前审核阶段版本号';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.currentauditstagename IS '当前审核阶段名称';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.approvalstate IS '确认状态|0:暂存;1:待确认;2:确认通过;3:确认驳回;4:无需确认';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.approvalresult IS '确认结果';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.approvalrejectwarn IS '确认驳回提醒|0:不提醒;1:提醒';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.createman IS '创建人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.trman IS '更新人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.trdatetime IS '更新时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.trversion IS '时间戳';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapproval_25.approvalordertype IS '确认单类型|0:修改变更单;1:隐藏变更单';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_Op7E3q6cMh8cYdBk",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23 (\n   spcsaleplanapprovaldetailid BIGINT NOT NULL,\n   splittablename              TEXT NOT NULL,\n   spcsaleid                   BIGINT NOT NULL,\n   spcsaleplanapprovalid       BIGINT NOT NULL,\n   planmonth                   TEXT NOT NULL,\n   planapplyqty                BIGINT NOT NULL,\n   transportationmethod        TEXT NOT NULL,\n   createman                   TEXT NOT NULL,\n   createdatetime              TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman                       TEXT NOT NULL,\n   trdatetime                  TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion                   TIMESTAMP WITH TIME ZONE NOT NULL,\n   PRIMARY KEY(spcsaleplanapprovaldetailid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23 IS 'SPC销售计划确认明细表_23';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23.spcsaleplanapprovaldetailid IS 'SPC销售计划确认明细表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23.splittablename IS '分表名(23)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23.spcsaleid IS 'SPC销售商品表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23.spcsaleplanapprovalid IS 'SPC销售计划确认表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23.planmonth IS '计划月(23MM)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23.planapplyqty IS '计划申请量';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23.transportationmethod IS '运输方式';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23.createman IS '创建人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23.trman IS '更新人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23.trdatetime IS '更新时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_23.trversion IS '时间戳';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        },
+        {
+            "ruleTargetType": "Table",
+            "ruleName": "DefineDstTableSettings_Table_b7o8AhKeIBovybt2",
+            "ruleActionType": "DefineDstTableSettings",
+            "ruleExpression": {
+                "ddlString": "BEGIN;\nCREATE TABLE IF NOT EXISTS ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24 (\n   spcsaleplanapprovaldetailid BIGINT NOT NULL,\n   splittablename              TEXT NOT NULL,\n   spcsaleid                   BIGINT NOT NULL,\n   spcsaleplanapprovalid       BIGINT NOT NULL,\n   planmonth                   TEXT NOT NULL,\n   planapplyqty                BIGINT NOT NULL,\n   transportationmethod        TEXT NOT NULL,\n   createman                   TEXT NOT NULL,\n   createdatetime              TIMESTAMP WITH TIME ZONE NOT NULL,\n   trman                       TEXT NOT NULL,\n   trdatetime                  TIMESTAMP WITH TIME ZONE NOT NULL,\n   trversion                   TIMESTAMP WITH TIME ZONE NOT NULL,\n   PRIMARY KEY(spcsaleplanapprovaldetailid,splittablename)\n);\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24', 'time_to_live_in_seconds', '3153600000');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24', 'orientation', 'column');\nCALL SET_TABLE_PROPERTY('ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24', 'binlog.level', 'none');COMMENT ON TABLE ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24 IS 'SPC销售计划确认明细表_24';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24.spcsaleplanapprovaldetailid IS 'SPC销售计划确认明细表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24.splittablename IS '分表名(24)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24.spcsaleid IS 'SPC销售商品表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24.spcsaleplanapprovalid IS 'SPC销售计划确认表ID';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24.planmonth IS '计划月(24MM)';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24.planapplyqty IS '计划申请量';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24.transportationmethod IS '运输方式';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24.createman IS '创建人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24.createdatetime IS '创建时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24.trman IS '更新人';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24.trdatetime IS '更新时间';\nCOMMENT ON COLUMN ods_erp_nbp2_materialcontrol.spcsaleplanapprovaldetail_24.trversion IS '时间戳';\nCOMMIT;\n",
+                "ddlType": "STRUCT"
+            }
+        }
+    ],
+    "migrationType": "FullAndRealtimeIncremental",
+    "jobType": "DatabaseRealtimeMigration",
+    "destinationDataSourceSettings": [
+        {
+            "dataSourceProperties": {},
+            "dataSourceName": "baitu"
+        }
+    ],
+    "sourceDataSourceType": "MySQL"
+}
